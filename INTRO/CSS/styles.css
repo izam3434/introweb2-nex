@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    background-color: lightgray;
+    font-family: "Roboto", sans-serif;
+    
+}
+h1{
+    font-size: 80px;
+}
+
+header{
+    background-color: red;
+    font-size: 100px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+nav{
+    background-color: goldenrod;
+    color: white;
+    float: left;
+    width: 25%;
+    text-align: center;
+    height: 400px;
+    font-size: 50px;
+    padding: 20px;
+}
+article{
+    background-color: palevioletred;
+    color: white;
+    float: left;
+    width: 75%;
+    text-align: center;
+    height: 400px;
+    font-size: 60px;
+    padding: 20px;
+}
+footer{
+    background-color: cyan;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    font-size: 80px;
+    height: auto;
+}
+
+@media (max-width=600px) {
+    nav, article{
+        width: 100%;
+        height: auto;
+    }
+    header,footer{
+        font-size: 60px;
+    }
+}
